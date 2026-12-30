@@ -1,0 +1,35 @@
+{
+  "weights": "/content/drive/MyDrive/roadguardian-training/rdd2022_india_pothole_yolo11s/weights/best.pt",
+  "test": {
+    "precision": 0.4628,
+    "recall": 0.3941,
+    "mAP50": 0.3611,
+    "mAP50-95": 0.1296
+  },
+  "dataset": {
+    "train": {
+      "images": 2112,
+      "pothole_boxes": 2204,
+      "images_with_potholes": 1056,
+      "images_without_potholes": 1056,
+      "missing_labels": 0,
+      "invalid_boxes": 0
+    },
+    "val": {
+      "images": 1080,
+      "pothole_boxes": 511,
+      "images_with_potholes": 237,
+      "images_without_potholes": 843,
+      "missing_labels": 0,
+      "invalid_boxes": 0
+    },
+    "test": {
+      "images": 1080,
+      "pothole_boxes": 472,
+      "images_with_potholes": 237,
+      "images_without_potholes": 843,
+      "missing_labels": 0,
+      "invalid_boxes": 0
+    }
+  }
+}

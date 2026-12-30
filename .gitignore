@@ -1,0 +1,6 @@
+.venv/
+dataset/
+rdd2022-raw/
+training/
+__pycache__/
+*.cache
